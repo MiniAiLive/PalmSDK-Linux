@@ -62,6 +62,7 @@ Your machine code looks like `MAIMC.eyJ…` and can be obtained three ways:
   { "status": "ok", "code": 0, "message": "OK",
     "data": { "machine_code": "MAIMC.eyJ..." } }
   ```
+<img width="739" height="488" alt="002" src="https://github.com/user-attachments/assets/13f0c8d6-8e91-4072-8bc2-6f69879ac7fb" />
 
 ### Step 2 — Request your license
 
@@ -89,6 +90,7 @@ You can activate in any of these ways:
 
 Once activated, the key is remembered — you do not need to activate again on each
 start.
+<img width="740" height="485" alt="003" src="https://github.com/user-attachments/assets/824afe7d-5d4d-4c82-8229-ec50207f0695" />
 
 ### Step 4 — Check license status
 
